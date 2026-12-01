@@ -311,6 +311,9 @@
   .section--assessor { background: radial-gradient(120% 90% at 80% 0%, rgba(35,164,85,0.10), transparent 55%), var(--stage); }
 
   @media (max-width: 820px) { .cards, .steps { grid-template-columns: 1fr; } }
+  a.card { display: block; color: inherit; text-decoration: none; transition: border-color .2s, background .2s; }
+  a.card:hover { border-color: var(--brand); background: rgba(255,255,255,0.05); }
+  a.card h3::after { content: " →"; color: var(--brand); }
 
   /* ===== Rodape (igual ao das outras paginas) ===== */
   .footer { padding:48px calc(clamp(24px,6vw,64px) + var(--sar)) calc(40px + var(--sab)) calc(clamp(24px,6vw,64px) + var(--sal)); border-top:1px solid rgba(255,255,255,0.06); background:var(--stage); }
@@ -610,7 +613,7 @@
         </a>
         <a class="duas__card duas__card--sol" href="/leasing-de-placas-solares">
           <span class="duas__tag">Leasing de placas solares · AlugSol</span>
-          <h3>Sua usina com zero investimento</h3>
+          <h3>Sua usina com zero investimento inicial</h3>
           <ul>
             <li>61 parcelas no valor aproximado da sua conta</li>
             <li>Manutenção inclusa durante o contrato</li>
@@ -618,6 +621,40 @@
             <li>Depois das 61 parcelas, a usina passa a ser sua automaticamente</li>
           </ul>
           <span class="duas__go">Ver se minha cidade está aberta →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA QUEM E -->
+  <section class="section" id="para-quem">
+    <div class="wrap">
+      <div class="eyebrow">Para quem é</div>
+      <h2 class="section__title">Veja como funciona no seu caso</h2>
+      <div class="cards">
+        <a class="card" href="/energia-por-assinatura-residencial">
+          <h3>Casas e apartamentos</h3>
+          <p>Inclusive em imóvel alugado.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-empresas">
+          <h3>Empresas e comércios</h3>
+          <p>Lojas, escritórios, restaurantes e indústrias.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-condominios">
+          <h3>Condomínios</h3>
+          <p>Conta da área comum mais baixa.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-clinicas">
+          <h3>Clínicas e consultórios</h3>
+          <p>Sem interromper o atendimento.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-igrejas">
+          <h3>Igrejas e templos</h3>
+          <p>Menos peso no caixa da igreja.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-multiplas-unidades">
+          <h3>Várias unidades</h3>
+          <p>Redes, franquias e filiais.</p>
         </a>
       </div>
     </div>
@@ -784,7 +821,7 @@
         <a href="/cartao">Cartão · Josmair</a>
         <a href="/cartao-junior">Cartão · Junior</a>
       </nav>
-      <small>Sunnesul · Assessoria de energia — a Sunne já está em 18 estados e atende mais de 45 mil clientes. Página informativa de parceiro. · CNPJ 68.200.157/0001-02 · Sunnesul é operado por um Assessor de Energia credenciado autônomo. Não é o site oficial da Sunne, cuja página oficial é sunne.com.br.</small>
+      <small>Sunnesul · Assessoria de energia — a Sunne já está em 18 estados. Página informativa de parceiro. · CNPJ 68.200.157/0001-02 · Sunnesul é operado por um Assessor de Energia credenciado autônomo. Não é o site oficial da Sunne, cuja página oficial é sunne.com.br.</small>
     </div>
   </footer>
 

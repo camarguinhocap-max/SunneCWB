@@ -115,6 +115,9 @@
   .card__ic svg { width:21px; height:21px; }
   .card h3 { font-size:1.12rem; font-weight:600; }
   .card p { margin-top:8px; color:var(--muted); font-size:0.97rem; line-height:1.55; }
+  a.card { display:block; text-decoration:none; transition:border-color .2s, background .2s; }
+  a.card:hover { border-color:var(--brand); background:rgba(255,255,255,0.05); }
+  a.card h3::after { content:" →"; color:var(--brand); }
 
   .steps { margin-top:48px; display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
   .step { padding-top:20px; border-top:2px solid var(--brand-soft); }
@@ -198,7 +201,7 @@
       "name": "Como funciona a energia por assinatura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pela geração distribuída, você assina parte de uma usina solar e recebe créditos de energia na conta de luz. À concessionária paga impostos e distribuição; o excedente, compensado pelos créditos, é pago ao gerador já com desconto."
+        "text": "Pela geração distribuída, você assina parte de uma usina solar e recebe créditos de energia na sua conta de luz. À distribuidora, você paga os impostos e parte da distribuição; o restante, compensado pelos créditos da usina, é pago ao gerador já com desconto. O desconto é de até 20% (de 1% a 20%), sem investimento e sem obras."
       }
     },
     {
@@ -206,7 +209,7 @@
       "name": "Quais são as vantagens da energia por assinatura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Acesso a energia renovável sem comprar equipamento, previsibilidade de custo com desconto fixado em contrato e contribuição direta para a sustentabilidade."
+        "text": "Desconto de até 20% na conta de luz (de 1% a 20%), definido em contrato. Sem obra, sem placas e sem investimento inicial. Funciona em imóvel próprio ou alugado, com adesão 100% digital, e os créditos vêm de usinas solares."
       }
     },
     {
@@ -214,7 +217,7 @@
       "name": "Tem taxa de adesão ou custo extra?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não há taxa de adesão. Você paga os impostos à concessionária e a energia compensada ao gerador com desconto. O total fica menor do que a conta sem o modelo."
+        "text": "Não há taxa de adesão nem investimento inicial. Você paga à distribuidora os impostos e o valor mínimo, e à Sunne a energia compensada, já com o desconto. Somando as duas partes, o total fica menor do que a conta sem a assinatura."
       }
     },
     {
@@ -339,7 +342,7 @@
       <h2 class="title">Como funciona na sua conta</h2>
       <div class="steps">
         <div class="step"><div class="step__n">01</div><h4>Créditos de energia</h4><p>Você recebe créditos de uma usina solar parceira, abatidos direto na sua conta.</p></div>
-        <div class="step"><div class="step__n">02</div><h4>Dois valores, um menor</h4><p>Você paga os impostos/distribuição à concessionária e a energia compensada ao gerador — com desconto.</p></div>
+        <div class="step"><div class="step__n">02</div><h4>Dois valores, um menor</h4><p>Você paga à distribuidora os impostos e o valor mínimo, e à Sunne a energia compensada, já com o desconto.</p></div>
         <div class="step"><div class="step__n">03</div><h4>Você paga menos</h4><p>A soma das duas partes fica bem abaixo do que você pagaria sem o modelo.</p></div>
       </div>
       <div class="cta-row">
@@ -478,6 +481,40 @@
   })();
   </script>
 
+  <!-- PARA QUEM E -->
+  <section class="section" id="para-quem">
+    <div class="wrap">
+      <div class="eyebrow">Para quem é</div>
+      <h2 class="title">Veja como funciona no seu caso</h2>
+      <div class="cards">
+        <a class="card" href="/energia-por-assinatura-residencial">
+          <h3>Casas e apartamentos</h3>
+          <p>Inclusive em imóvel alugado.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-empresas">
+          <h3>Empresas e comércios</h3>
+          <p>Lojas, escritórios, restaurantes e indústrias.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-condominios">
+          <h3>Condomínios</h3>
+          <p>Conta da área comum mais baixa.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-clinicas">
+          <h3>Clínicas e consultórios</h3>
+          <p>Sem interromper o atendimento.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-para-igrejas">
+          <h3>Igrejas e templos</h3>
+          <p>Menos peso no caixa da igreja.</p>
+        </a>
+        <a class="card" href="/energia-por-assinatura-multiplas-unidades">
+          <h3>Várias unidades</h3>
+          <p>Redes, franquias e filiais.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section class="section" id="faq">
     <div class="wrap">
@@ -486,19 +523,19 @@
       <div class="faq">
         <details open>
           <summary>Como funciona o modelo?</summary>
-          <p>Pela geração distribuída, você "assina" parte de uma usina solar e recebe créditos de energia na sua conta de luz. À concessionária, você paga os impostos e parte da distribuição; o excedente, compensado pelos créditos da usina, é pago ao gerador já com desconto. O resultado é uma economia que costuma equivaler a uma ou duas faturas por ano — sem investimento e sem obras.</p>
+          <p>Pela geração distribuída, você "assina" parte de uma usina solar e recebe créditos de energia na sua conta de luz. À distribuidora, você paga os impostos e parte da distribuição; o restante, compensado pelos créditos da usina, é pago ao gerador já com desconto. O desconto é de até 20% (de 1% a 20%), sem investimento e sem obras.</p>
         </details>
         <details>
           <summary>Quais são as vantagens?</summary>
-          <p>Acesso à energia renovável sem precisar comprar equipamento próprio, mais previsibilidade de custo por causa do desconto fixado em contrato, e uma contribuição direta para a sustentabilidade, já que a fonte é renovável.</p>
+          <p>Desconto de até 20% na conta de luz (de 1% a 20%), definido em contrato. Sem obra, sem placas e sem investimento inicial. Funciona em imóvel próprio ou alugado, com adesão 100% digital, e os créditos vêm de usinas solares.</p>
         </details>
         <details>
           <summary>Tem taxa de adesão ou custo extra?</summary>
-          <p>Não há taxa de adesão para participar. Você paga os impostos à concessionária e a energia compensada ao gerador, com o desconto aplicado. Somando as duas partes, o total fica bem menor do que a conta sem o modelo.</p>
+          <p>Não há taxa de adesão nem investimento inicial. Você paga à distribuidora os impostos e o valor mínimo, e à Sunne a energia compensada, já com o desconto. Somando as duas partes, o total fica menor do que a conta sem a assinatura.</p>
         </details>
         <details>
           <summary>Como escolher um bom serviço?</summary>
-          <p>Vale checar a reputação e a experiência da empresa e entender bem o contrato — prazo e condições de rescisão, por exemplo. Com a Sunne, você acessa ofertas de todo o Brasil por um marketplace de energia, com planos que combinam com o seu perfil de consumo e um time de especialistas para ajudar na decisão.</p>
+          <p>Vale checar a reputação e a experiência da empresa e entender bem o contrato, como o prazo e as condições de rescisão. Antes de assinar, você recebe uma simulação com o desconto estimado para a sua conta, e a Sunnesul acompanha a adesão do início ao fim.</p>
         </details>
         <details>
           <summary>Esse modelo tem base jurídica?</summary>
@@ -537,7 +574,7 @@
         <a href="/cartao-junior">Cartão · Junior</a>
         <a class="js-wa" href="https://wa.me/5541999594737?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Sunne.">WhatsApp</a>
       </nav>
-      <small>Sunnesul · Assessoria de energia — a Sunne já está em 18 estados e atende mais de 45 mil clientes. Página informativa de parceiro.</small>
+      <small>Sunnesul · Assessoria de energia — a Sunne já está em 18 estados. Página informativa de parceiro.</small>
     </div>
   </footer>
 
