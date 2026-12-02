@@ -13,7 +13,7 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Energia por Assinatura: até 20% de desconto na conta de luz | Sunnesul</title>
+<title>Energia por assinatura: até 20% na conta de luz | Sunnesul</title>
 <meta name="description" content="Como funciona a energia por assinatura: até 20% de desconto na conta de luz, sem obras e sem investimento, em 18 estados. Veja o simulador e tire suas dúvidas.">
 <meta name="keywords" content="energia por assinatura, energia solar por assinatura, desconto na conta de luz, geração distribuída, lei 14.300, energia por assinatura curitiba, energia por assinatura paraná, sunnesul">
 <meta name="author" content="Sunnesul — Assessoria de Energia">
@@ -32,14 +32,14 @@
 <meta property="og:site_name" content="Sunnesul">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://sunnesul.com.br/energia-por-assinatura">
-<meta property="og:title" content="Energia por Assinatura: até 20% de desconto na conta de luz | Sunnesul">
+<meta property="og:title" content="Energia por assinatura: até 20% na conta de luz | Sunnesul">
 <meta property="og:description" content="Como funciona a energia por assinatura: até 20% de desconto na conta de luz, sem obras e sem investimento, em 18 estados. Veja o simulador e tire suas dúvidas.">
 <meta property="og:image" content="https://sunnesul.com.br/simulacao-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Simulador de economia na conta de luz — Sunnesul">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Energia por Assinatura: até 20% de desconto na conta de luz | Sunnesul">
+<meta name="twitter:title" content="Energia por assinatura: até 20% na conta de luz | Sunnesul">
 <meta name="twitter:description" content="Como funciona a energia por assinatura: até 20% de desconto na conta de luz, sem obras e sem investimento, em 18 estados. Veja o simulador e tire suas dúvidas.">
 <meta name="twitter:image" content="https://sunnesul.com.br/simulacao-preview.png">
 
@@ -397,9 +397,9 @@
       <div class="sim__box">
         <label class="sim__label">Tipo de ligação</label>
         <div class="sim__fases" id="sim-fases">
-          <div class="sim__fase on" data-desc="30" data-min="130"><b>Monofásico</b><small>desc. ~30 kWh</small></div>
-          <div class="sim__fase" data-desc="50" data-min="150"><b>Bifásico</b><small>desc. ~50 kWh</small></div>
-          <div class="sim__fase" data-desc="100" data-min="200"><b>Trifásico</b><small>desc. ~100 kWh</small></div>
+          <div class="sim__fase on" data-desc="30" data-min="250"><b>Monofásico</b><small>desc. ~30 kWh</small></div>
+          <div class="sim__fase" data-desc="50" data-min="250"><b>Bifásico</b><small>desc. ~50 kWh</small></div>
+          <div class="sim__fase" data-desc="100" data-min="250"><b>Trifásico</b><small>desc. ~100 kWh</small></div>
         </div>
 
         <label class="sim__label" for="sim-valor" style="margin-top:22px">Sua conta de luz por mês</label>
@@ -415,7 +415,7 @@
         <div class="sim__out" id="sim-out">
           <div class="sim__cell">
             <b id="sim-mes">R$ 67,50</b>
-            <small>de economia por mês · CNPJ 68.200.157/0001-02 · Sunnesul é operado por um Assessor de Energia credenciado autônomo. Não é o site oficial da Sunne, cuja página oficial é sunne.com.br.</small>
+            <small>de economia por mês</small>
           </div>
           <div class="sim__cell sim__cell--year">
             <b id="sim-ano">R$ 810,00</b>
@@ -424,9 +424,8 @@
         </div>
 
         <div class="sim__min" id="sim-min">
-          Para esse valor de conta, não conseguimos gerar uma estimativa automática confiável.
-          <b>Faça uma simulação real</b>: toque em <b>Simular grátis</b> ou fale no WhatsApp para
-          calcularmos com base na sua conta de verdade.
+          A energia por assinatura é indicada para contas a partir de <b>R$ 250 por mês</b>.
+          Se a sua conta é menor, fale com a gente no WhatsApp para avaliarmos o seu caso.
         </div>
 
         <p class="sim__note" id="sim-nota">
@@ -451,7 +450,7 @@
     var out=document.getElementById('sim-out'), min=document.getElementById('sim-min');
     var fases=document.querySelectorAll('.sim__fase');
     var brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
-    var descKwh=30, contaMin=130; // padrao: monofasico
+    var descKwh=30, contaMin=250; // padrao: monofasico
     function calc(){
       var valor=parseFloat(v.value)||0, pct=parseInt(d.value,10);
       if(valor<0) valor=0;
@@ -574,7 +573,7 @@
         <a href="/cartao-junior">Cartão · Junior</a>
         <a class="js-wa" href="https://wa.me/5541999594737?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Sunne.">WhatsApp</a>
       </nav>
-      <small>Sunnesul · Assessoria de energia — a Sunne já está em 18 estados. Página informativa de parceiro.</small>
+      <small>Sunnesul · Assessoria de energia — a Sunne já está em 18 estados. Página informativa de parceiro. · CNPJ 68.200.157/0001-02 · Sunnesul é operado por um Assessor de Energia credenciado autônomo. Não é o site oficial da Sunne, cuja página oficial é sunne.com.br.</small>
     </div>
   </footer>
 
